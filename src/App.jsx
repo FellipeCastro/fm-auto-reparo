@@ -276,11 +276,11 @@ const App = () => {
                                     </li>
                                     <li className="flex items-center mb-2">
                                         <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-red-700 rounded-full mr-2 sm:mr-3"></span>
-                                        Bandagens e coxins
+                                        Borrachas e coxins
                                     </li>
                                     <li className="flex items-center">
                                         <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-red-700 rounded-full mr-2 sm:mr-3"></span>
-                                        Geometria e balanceamento
+                                        Batentes e bandejas
                                     </li>
                                 </ul>
                             </div>
@@ -346,10 +346,7 @@ const App = () => {
                 </div>
             </section>
 
-            <section
-                id="feedback"
-                className="py-12 sm:py-16 bg-gray-100"
-            >
+            <section id="feedback" className="py-12 sm:py-16 bg-gray-100">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-8 sm:mb-10 lg:mb-12">
                         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
@@ -592,28 +589,16 @@ const App = () => {
                             <div className="space-y-1 sm:space-y-2">
                                 <div className="flex items-center gap-2 mb-1 sm:mb-2">
                                     <div
-                                        className={`w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full ${
-                                            isOficinaOpen
-                                                ? "bg-green-500 animate-pulse"
-                                                : "bg-red-500"
-                                        }`}
+                                        className={`w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-green-500 animate-pulse`}
                                     ></div>
                                     <span
-                                        className={`font-medium text-xs sm:text-sm lg:text-base ${
-                                            isOficinaOpen
-                                                ? "text-green-600"
-                                                : "text-red-600"
-                                        }`}
+                                        className={`font-medium text-xs sm:text-sm lg:text-base text-green-700`}
                                     >
-                                        {isOficinaOpen
-                                            ? "Aberto agora"
-                                            : "Fechado"}
+                                        Aberto agora
                                     </span>
                                 </div>
                                 <p className="text-gray-600 text-xs sm:text-sm lg:text-base">
-                                    Segunda a Sexta das 8h às 18h
-                                    <br />
-                                    Sábado das 8h às 12h
+                                    Atendimento por demanda
                                 </p>
                             </div>
                         </div>
@@ -628,23 +613,23 @@ const App = () => {
                                     className="text-gray-600 hover:text-gray-900 hover:underline transition-colors flex items-center gap-2 text-xs sm:text-sm lg:text-base"
                                 >
                                     <FaPhone className="text-gray-600 shrink-0 text-xs sm:text-sm" />
-                                    (11) 9999-9999
+                                    (11) 99539-6234
                                 </a>
                                 <a
-                                    href="mailto:contato@fmautoreparo.com"
+                                    href="mailto:filipesamuel2025@gmail.com"
                                     className="text-gray-600 hover:text-gray-900 hover:underline transition-colors flex items-center gap-2 text-xs sm:text-sm lg:text-base"
                                 >
                                     <FaEnvelope className="text-gray-600 shrink-0 text-xs sm:text-sm" />
-                                    contato@fmautoreparo.com
+                                    filipesamuel2025@gmail.com
                                 </a>
                                 <a
-                                    href="#"
+                                    href="https://maps.app.goo.gl/4FcvoVeQwrrTjXEY6"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="text-gray-600 hover:text-gray-900 hover:underline transition-colors flex items-center gap-2 text-xs sm:text-sm lg:text-base"
                                 >
                                     <FaMapMarkerAlt className="text-gray-600 shrink-0 text-xs sm:text-sm" />
-                                    Av. Automotiva, 456 - Centro, SP
+                                    R. Américo de Campos, 220
                                 </a>
                             </div>
                         </div>
@@ -656,7 +641,7 @@ const App = () => {
                             <ul className="flex gap-2 sm:gap-3 lg:gap-4">
                                 <li>
                                     <a
-                                        href="#"
+                                        href="https://www.facebook.com/"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 bg-gray-900 rounded-md flex items-center justify-center hover:bg-gray-700 transition-colors"
@@ -667,7 +652,7 @@ const App = () => {
                                 </li>
                                 <li>
                                     <a
-                                        href="#"
+                                        href="https://www.instagram.com/fm_auto_reparo/"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 bg-gray-900 rounded-md flex items-center justify-center hover:bg-gray-700 transition-colors"

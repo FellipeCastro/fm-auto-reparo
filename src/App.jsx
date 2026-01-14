@@ -18,7 +18,7 @@ import img from "./assets/about.jpg";
 const App = () => {
     const isOficinaOpen = true;
     const [menuOpen, setMenuOpen] = useState(false);
-    const phone = 11999999999;
+    const phone = 11995396234;
 
     return (
         <>
@@ -348,7 +348,7 @@ const App = () => {
 
             <section
                 id="feedback"
-                className="py-12 sm:py-16 bg-linear-to-b from-gray-50 to-white"
+                className="py-12 sm:py-16 bg-gray-100"
             >
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-8 sm:mb-10 lg:mb-12">
@@ -480,7 +480,7 @@ const App = () => {
 
             <section
                 id="sobre"
-                className="flex flex-col lg:flex-row items-center justify-center gap-6 sm:gap-8 px-4 sm:px-6 lg:px-8 xl:px-32 py-8 sm:py-12 lg:py-16 bg-linear-to-br from-gray-100 via-white to-red-50 shadow-md"
+                className="flex flex-col lg:flex-row items-center justify-center gap-6 sm:gap-8 px-4 sm:px-6 lg:px-8 xl:px-32 py-8 sm:py-12 lg:py-16 bg-gray-50 shadow-md"
             >
                 <img
                     src={img}
